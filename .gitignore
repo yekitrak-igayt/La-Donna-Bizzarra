@@ -1,0 +1,4 @@
+# Build artifacts
+src/bitboard
+src/bitboard.exe
+*.o
